@@ -1,0 +1,11 @@
+# Node
+node_modules/
+
+# Build output
+dist/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.log
+
